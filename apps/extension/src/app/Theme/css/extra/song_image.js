@@ -1,7 +1,7 @@
 export const song_image = /*css*/ `
 :root {
-  --ts-songimg-border-radius: 9px;
-  --ts-songimg-thumbnail-border-radius: 4px;
+  --ts-songimg-border-radius: 14px;
+  --ts-songimg-thumbnail-border-radius: 5px;
   --ts-songimg-box-shadow: 0 1px 3px rgb(0 0 0 / 0.3);
 }
 
@@ -15,11 +15,11 @@ ytmusic-two-row-item-renderer[aspect-ratio=MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_R
 }
 
 #ytmusic-carousel ytmusic-two-row-item-renderer[aspect-ratio=MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE] .image-wrapper.ytmusic-two-row-item-renderer {
-  border-radius: 7px;
+  border-radius: 8px;
 }
 
 #ytmusic-carousel ytmusic-two-row-item-renderer[aspect-ratio=MUSIC_TWO_ROW_ITEM_THUMBNAIL_ASPECT_RATIO_SQUARE] .image.ytmusic-two-row-item-renderer {
-  border-radius: 7px;
+  border-radius: 8px;
 }
 
 .image-wrapper.ytmusic-two-row-item-renderer {
@@ -85,15 +85,15 @@ ytmusic-player[player-ui-state=FULLSCREEN] #song-image #img {
   border-radius: var(--ts-songimg-border-radius);
   box-shadow: var(--ts-songimg-box-shadow);
   /* filter: drop-shadow(0px 0px 200px hsl(var(--ts-palette-dominant-hue), var(--ts-palette-dominant-saturation), 50%)); */
-  width: 700px;
-  height: 700px;
+  width: 900px;
+  height: 900px;
   margin: 0;
 }
 /* end PlayPage song img styling */
 
 /* Your likes and playlists and albums image */
 #thumbnail {
-  border-radius: 6px !important;
+  border-radius: 7px !important;
 }
 
 ytmusic-responsive-header-renderer {

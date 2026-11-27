@@ -30,11 +30,6 @@ button.ytmusic-sort-filter-button-renderer {
   --ytmusic-text-primary: var(--ts-primary-text-color, tomato) !important;
 }
 
-/* getting the rest of texts */
-yt-formatted-string {
-  color: var(--ts-primary-text-color);
-}
-
 /* random texts like on the right click menu and some pills and buttons */
 .text {
   color: var(--ts-primary-text-color, #947a41)!important;
@@ -364,5 +359,94 @@ tp-yt-iron-input.tp-yt-paper-input>input.tp-yt-paper-input {
 
 .section-title.ytmusic-dismissable-dialog-renderer {
     color: var(--ts-primary-text-color);
+}
+
+.yt-list-item-view-model__title {
+    color: var(--ts-primary-text-color);
+}
+
+.ytListItemViewModelTitle {
+  color: var(--ts-primary-text-color);
+}
+
+.ytSpecButtonShapeNextOverlay.ytSpecButtonShapeNextText {
+    color: var(--ts-primary-text-color);
+}
+
+.subscriber-count-text.ytmusic-subscribe-button-renderer {
+  color: var(--ts-primary-text-color);
+}
+
+.ytmusicCardShelfHeaderBasicRendererTitle {
+  color: var(--ts-primary-text-color);
+}
+
+.dialog-title.ytmusic-playback-rate-popup-renderer {
+    color: var(--ts-primary-text-color);
+    --yt-endpoint-color: var(--ts-primary-text-color);
+    --yt-endpoint-hover-color: var(--ts-primary-text-color);
+    --yt-endpoint-visited-color: var(--ts-primary-text-color);
+}
+
+tp-yt-paper-item.ytmusic-playback-rate-popup-renderer {
+  color: var(--ts-primary-text-color);
+}
+
+.ytmusicTrackInfoTitle {
+   color: var(--ts-primary-text-color);
+}
+
+.ytmusicTrackInfoByline {
+  color: var(--ts-tertiary-text-color);
+}
+
+.ytMusicMiniPlayerTimeInfo {
+  color: var(--ts-tertiary-text-color);
+}
+
+.messages.ytmusic-mealbar-promo-renderer {
+    color: var(--ts-primary-text-color);
+}
+
+#account-name.ytd-active-account-header-renderer {
+    color: var(--ts-primary-text-color);
+}
+
+tp-yt-paper-item.ytd-compact-link-renderer {
+  color: var(--ts-primary-text-color);
+}
+
+#email.ytd-active-account-header-renderer {
+  color: var(--ts-primary-text-color);
+}
+
+yt-formatted-string.ytd-comments-header-renderer {
+  color: var(--ts-primary-text-color);
+}
+
+#content-text.ytd-comment-view-model {
+  color: var(--ts-primary-text-color);
+}
+
+#author-text.yt-simple-endpoint.ytd-comment-view-model {
+  color: var(--ts-primary-text-color);
+}
+
+#published-time-text.ytd-comment-view-model {
+    --yt-endpoint-color: var(--ts-secondary-text-color);
+    --yt-endpoint-visited-color: var(--ts-secondary-text-color);
+    color: var(--ts-secondary-text-color);
+}
+
+ytd-comment-engagement-bar {
+    color: var(--ts-secondary-text-color);
+}
+
+#simplebox-placeholder.ytd-comment-simplebox-renderer {
+  color: var(--ts-secondary-text-color);
+}
+
+.confirm-button.ytmusic-channel-creation-form-renderer {
+  color: var(--ts-primary-text-color);
 }
 `;

@@ -86,10 +86,6 @@ ytmusic-player-bar {
   transition: var(--ts-bgcolor-transition) !important;
 }
 
-ytmusic-app-layout[player-fullscreened] > [slot=player-bar] {
-  background: var(--ts-playerbar-color) !important;
-}
-
 tp-yt-paper-listbox {
   background: var(--ts-playerbar-color);
 }
@@ -237,5 +233,25 @@ html[light] .immersive-background.ytmusic-card-shelf-renderer ytmusic-fullbleed-
 ytmusic-network-status-banner[current-state=OFFLINE] {
   background-color: var(--ts-playerbar-color);
   border-top: 1px solid #00000033;
+}
+
+ytmusic-search-suggestion {
+  background: var(--ts-body-color);
+}
+
+ytmusic-search-box[opened] .search-box.ytmusic-search-box {
+  background: var(--ts-body-color);
+}
+
+ytmusic-app[is-miniplayer-enabled] ytmusic-miniplayer.ytmusic-app {
+  background: none;
+}
+
+#hover-time-info.ytmusic-player-bar {
+  background-color: var(--ts-base-00-color);
+}
+
+ytmusic-dialog {
+  background-color: var(--ts-body-color);
 }
 `;

@@ -401,4 +401,127 @@ export const icons_buttons = /*css*/ `
   #song-media-window yt-icon {
     fill: #fff;
   }
+
+  ytmusic-menu-service-item-download-renderer {
+    --iron-icon-fill-color: var(--ts-secondary-icon-color);
+    --icon-color: var(--ts-primary-icon-color);
+  }
+
+  ytmusic-guide-entry-renderer {
+      color: var(--ts-secondary-icon-color);
+      --yt-endpoint-color: var(--ts-secondary-icon-color);
+      --yt-endpoint-hover-color: var(--ts-secondary-icon-color);
+      --yt-endpoint-visited-color: var(--ts-secondary-icon-color);
+  }
+
+  .icon.ytmusic-menu-service-item-renderer {
+    --icon-color: var(--ts-primary-icon-color);
+  }
+
+  ytmusic-toggle-menu-service-item-renderer {
+    --iron-icon-fill-color: var(--ts-primary-icon-color);
+    --icon-color: var(--ts-primary-icon-color);
+  }
+
+  .cast-button.ytmusic-cast-button {
+    height: 32px;
+    --iron-icon-fill-color: var(--ts-primary-icon-color);
+    --icon-color: var(--ts-primary-icon-color);
+  }
+
+  .ytmusicMultiPageMenuRendererDelhiIconsEnabled {
+    --yt-compact-link-icon-color: var(--ts-primary-icon-color);
+  }
+
+  #song-media-window button.yt-icon-button {
+    color: #fff;
+  }
+
+  .ytSpecButtonShapeNextMono.ytSpecButtonShapeNextTonal {
+    background: var(--ts-pill-color);
+    color: var(--ts-primary-icon-color);
+  } 
+
+  .ytSpecButtonShapeNextMono.ytSpecButtonShapeNextOutline {
+    color: var(--ts-primary-icon-color);
+    border-color: var(--ts-pill-hover-color);
+  }
+
+  .ytSpecButtonShapeNextMono.ytSpecButtonShapeNextText{
+    color: var(--ts-primary-icon-color);
+  }
+
+  ytmusic-chip-cloud-chip-renderer[chip-style=STYLE_LARGE_TRANSLUCENT_AND_SELECTED_WHITE] a.ytmusic-chip-cloud-chip-renderer {
+    background: var(--ts-pill-color);
+  }
+
+  ytmusic-chip-cloud-chip-renderer[chip-style=STYLE_LARGE_TRANSLUCENT_AND_SELECTED_WHITE] a.ytmusic-chip-cloud-chip-renderer:hover {
+    background-color: var(--ts-pill-hover-color);
+  }
+
+  .ytIconWrapperHost.ytd-compact-link-renderer, yt-icon.ytd-compact-link-renderer {
+    color: var(--ts-primary-icon-color);
+  }
+
+  .ytSpecButtonShapeNextMono.ytSpecButtonShapeNextText:hover {
+    background: var(--ts-pill-hover-color);
+  }
+
+  ytmusic-search-suggestion {
+    color: var(--ts-primary-icon-color);
+  }
+
+  ytmusic-chip-cloud-chip-renderer[chip-style=STYLE_DEFAULT] a.ytmusic-chip-cloud-chip-renderer, ytmusic-chip-cloud-chip-renderer[chip-style=STYLE_ICON_SECOND] a.ytmusic-chip-cloud-chip-renderer, ytmusic-chip-cloud-chip-renderer[chip-style=STYLE_UNKNOWN] a.ytmusic-chip-cloud-chip-renderer {
+    background: var(--ts-pill-color);
+  }
+
+  yt-icon[icon="yt-icons:close"] {
+    color: var(--ts-tertiary-icon-color);
+  }
+
+  .ytSpecButtonShapeNextOverlay.ytSpecButtonShapeNextText:hover {
+      background: var(--ts-base-100-alpha-02-color);
+  }
+
+  .ytSpecButtonShapeNextOverlay.ytSpecButtonShapeNextTonal {
+    color: var(--ts-primary-icon-color);
+  }
+
+  .ytSpecButtonShapeNextOverlay.ytSpecButtonShapeNextTonal {
+    background: var(--ts-pill-color);
+  }
+
+  .ytSpecButtonShapeNextSizeS.ytSpecButtonShapeNextSegmentedStart:after {
+    background: var(--ts-pill-hover-color);
+  }
+
+  .ytSpecButtonShapeNextMono.ytSpecButtonShapeNextFilled {
+    background: var(--ts-pill-color);
+  }
+
+  .yt-icon:where(.yt-icon-container), .yt-icon:where(.ytIconWrapperHost), yt-icon {
+    color: var(--ts-primary-icon-color);
+    fill: var(--ts-primary-icon-color);
+  }
+
+  #button.ytd-menu-renderer .ytIconWrapperHost.ytd-menu-renderer, #button.ytd-menu-renderer yt-icon.ytd-menu-renderer {
+    color: var(--ts-primary-icon-color);
+  }
+
+  #label-icon.yt-dropdown-menu {
+    color: var(--ts-primary-icon-color);
+  }
+
+  ytmusic-queue-header-renderer yt-icon {
+    color: var(--ts-inverse-icon-color);
+  }
+
+  .ytSpecButtonShapeNextMono.ytSpecButtonShapeNextText:hover:not(.ytSpecButtonShapeNextEnableLightTouchResponse) {
+    background: var(--ts-pill-hover-color);
+  }
+
+  ytmusic-player yt-icon {
+    color: white;
+    fill: white;
+  }
 `;

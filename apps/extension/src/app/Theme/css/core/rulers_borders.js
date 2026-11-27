@@ -35,6 +35,10 @@ export const rulers_borders = /*css*/ `
     border-bottom: 1px solid var(--ts-ruler-secondary-color, rgb(0 0 0 / 0.2));
   }
 
+  #nav-bar-background.ytmusic-app-layout {
+    border-bottom: 1px solid var(--ts-ruler-secondary-color, rgb(0 0 0 / 0.2));
+  }
+
   tp-yt-paper-listbox.ytmusic-menu-popup-renderer {
     border: 1px solid var(--ts-ruler-secondary-color, rgb(0 0 0 / 0.2));
   }
@@ -123,5 +127,13 @@ export const rulers_borders = /*css*/ `
 
   ytmusic-shelf-renderer:not([is-playlist-detail-page]):not([is-album-detail-page]) #contents.ytmusic-shelf-renderer>*.ytmusic-shelf-renderer:not(:last-child) {
     border-bottom: 1px solid var(--ts-ruler-secondary-color);
+  }
+
+  ytmusic-search-box:not([opened]):not([has-query]) .search-box.ytmusic-search-box {
+    border: 1px solid var(--ts-ruler-secondary-color);
+  }
+
+  #placeholder-area.ytd-comment-simplebox-renderer {
+    border-bottom: 1px solid var(--ts-ruler-primary-color);
   }
 `;

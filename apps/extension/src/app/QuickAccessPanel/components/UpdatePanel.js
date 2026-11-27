@@ -33,11 +33,10 @@ function UpdatePanel() {
         `}
       >
         <p>
-          <b>v1.2.8</b>
-          <span> (May 2025)</span>
+          <b>v26.10.2</b>
         </p>
         <br></br>
-        <p>- fix colors</p>
+        <p>- fix light colors</p>
         <br></br>
         <p>
           <b>{getMessage("updateNotice")}</b>
